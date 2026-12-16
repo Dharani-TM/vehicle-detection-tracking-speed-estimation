@@ -30,6 +30,4 @@ This project uses:
 - Supervision by Roboflow
 - NumPy
 
-## License
 
-This project is licensed under the MIT License.
